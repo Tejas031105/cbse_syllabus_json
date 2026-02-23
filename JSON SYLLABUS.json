@@ -1,0 +1,1445 @@
+{
+    "board": "CBSE",
+    "country": "India",
+    "version": "enterprise-v1",
+    "classes": [
+        {
+            "class": "Class 1",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "EVS"
+                }
+            ]
+        },
+        {
+            "class": "Class 2",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "EVS"
+                }
+            ]
+        },
+        {
+            "class": "Class 3",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "EVS"
+                }
+            ]
+        },
+        {
+            "class": "Class 4",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "EVS"
+                }
+            ]
+        },
+        {
+            "class": "Class 5",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "EVS"
+                }
+            ]
+        },
+        {
+            "class": "Class 6",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "Science"
+                },
+                {
+                    "name": "Social Science"
+                },
+                {
+                    "name": "Sanskrit"
+                }
+            ]
+        },
+        {
+            "class": "Class 7",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "Science"
+                },
+                {
+                    "name": "Social Science"
+                },
+                {
+                    "name": "Sanskrit"
+                }
+            ]
+        },
+        {
+            "class": "Class 8",
+            "source": "NCERT",
+            "subjects": [
+                {
+                    "name": "English"
+                },
+                {
+                    "name": "Hindi"
+                },
+                {
+                    "name": "Mathematics"
+                },
+                {
+                    "name": "Science"
+                },
+                {
+                    "name": "Social Science"
+                },
+                {
+                    "name": "Sanskrit"
+                }
+            ]
+        },
+        {
+            "class_group": "Class 9-10",
+            "source": "CBSE",
+            "subjects": [
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Arabic_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Assamese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bahasa Melayu",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bahasa_Melayu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bengali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bhutia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bodo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "English - Language and Literature",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_LL_2022-23.pdf"
+                },
+                {
+                    "name": "English Communicative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_Communicative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/French_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/German_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gujarati_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gurung",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gurung_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Japanese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kannada_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kashmiri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/KOKBOROK_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Lepcha_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Limboo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Malyalam_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Manipuri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Marathi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Mizo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Nepali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Odia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Persian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Punjabi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Rai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Rai_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Russian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Communiucative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Communiucative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sindhi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Spanish_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sherpa",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sherpa_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamang",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamang_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamil_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tangkhul_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Telangana_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tibetan_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Thai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Thai_sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Arabic_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Assamese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bahasa Melayu",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bahasa_Melayu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bengali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bhutia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bodo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "English - Language and Literature",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_LL_2022-23.pdf"
+                },
+                {
+                    "name": "English Communicative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_Communicative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/French_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/German_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gujarati_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gurung",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gurung_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Japanese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kannada_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kashmiri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/KOKBOROK_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Lepcha_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Limboo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Malyalam_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Manipuri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Marathi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Mizo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Nepali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Odia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Persian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Punjabi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Rai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Rai_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Russian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Communiucative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Communiucative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sindhi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Spanish_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sherpa",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sherpa_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamang",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamang_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamil_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tangkhul_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Telangana_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tibetan_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Thai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Thai_sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Arabic_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Assamese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bahasa Melayu",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bahasa_Melayu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bengali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bhutia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Bodo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "English - Language and Literature",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_LL_2022-23.pdf"
+                },
+                {
+                    "name": "English Communicative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/English_Communicative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/French_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/German_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gujarati_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Gurung",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Gurung_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Course-B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindi_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Japanese_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kannada_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Kashmiri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/KOKBOROK_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Lepcha_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Limboo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Malyalam_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Manipuri_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Marathi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Mizo_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Nepali_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Odia_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Persian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Punjabi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Rai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Rai_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Russian_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Communiucative",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sanskrit_Communiucative_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sindhi_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Spanish_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Sherpa",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Sherpa_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamang",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamang_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tamil_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tangkhul_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Telugu_Telangana_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Tibetan_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Thai",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Thai_sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course A",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_A_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Course B",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Urdu_Course_B_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Mathematics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Maths_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Science_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Social Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Social_Science_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Music (Vocal)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Carnatic_Vocal_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Music (Melodic Instruments)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Carnatic_Melodic_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Music (Percussion Instruments)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Carnatic_Percussion_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Music (Vocal)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindustani_Music_Vocal_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Music (Melodic Instruments)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindustani_Music_Melodic_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Music (Percussion Instruments)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Hindustani_Music_Percussion_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Painting",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Painting_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Home Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Home_Science_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "National Cadet Corps (NCC)",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/NCC_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Computer Applications",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Computer_Applications_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Elements of Business",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Elements_of_Business_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Elements of Book Keeping and Accountancy",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Sec/Elements_of_BK_Acc_Sec_2022-23.pdf"
+                },
+                {
+                    "name": "Art Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/ART_EDUCATION.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/Health_and_Physical_Education(HPE)IX-XII.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education",
+                    "url": "https://cbseacademic.nic.in/ValueEdu/Value%20Education%20Kits.pdf"
+                },
+                {
+                    "name": "Art Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/ART_EDUCATION.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/Health_and_Physical_Education(HPE)IX-XII.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education",
+                    "url": "https://cbseacademic.nic.in/ValueEdu/Value%20Education%20Kits.pdf"
+                },
+                {
+                    "name": "Art Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/ART_EDUCATION.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/Health_and_Physical_Education(HPE)IX-XII.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education",
+                    "url": "https://cbseacademic.nic.in/ValueEdu/Value%20Education%20Kits.pdf"
+                },
+                {
+                    "name": "Art Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/ART_EDUCATION.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/Coscholastic/Health_and_Physical_Education(HPE)IX-XII.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education",
+                    "url": "https://cbseacademic.nic.in/ValueEdu/Value%20Education%20Kits.pdf"
+                }
+            ]
+        },
+        {
+            "class_group": "Class 9-10",
+            "source": "CBSE",
+            "subjects": [
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Arabic_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Assamese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bengali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bhutia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bodo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/French_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/German_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Gujarati_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Japanese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kannada_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kashmiri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/KOKBOROK_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Lepcha_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Limboo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Malyalam_SrSec_2021_22.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Manipuri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Marathi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Mizo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Nepali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Odia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Persian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Punjabi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Russian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sindhi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Spanish_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tamil_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tangkhul_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_AP_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_Telangana_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tibetan_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_CORE_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Arabic_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Assamese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bengali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bhutia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bodo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/French_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/German_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Gujarati_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Japanese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kannada_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kashmiri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/KOKBOROK_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Lepcha_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Limboo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Malyalam_SrSec_2021_22.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Manipuri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Marathi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Mizo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Nepali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Odia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Persian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Punjabi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Russian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sindhi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Spanish_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tamil_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tangkhul_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_AP_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_Telangana_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tibetan_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_CORE_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Arabic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Arabic_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Assamese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Assamese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bengali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bengali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bhutia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bhutia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bodo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Bodo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "French",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/French_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "German",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/German_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Gujarati",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Gujarati_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindi Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindi_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "English Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/English_elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Japanese",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Japanese_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kannada",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kannada_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kashmiri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Kashmiri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Kokborok",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/KOKBOROK_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Lepcha",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Lepcha_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Limboo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Limboo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Malayalam",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Malyalam_SrSec_2021_22.pdf"
+                },
+                {
+                    "name": "Manipuri",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Manipuri_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Marathi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Marathi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Mizo",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Mizo_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Nepali",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Nepali_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Odia",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Odia_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Persian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Persian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Punjabi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Punjabi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Russian",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Russian_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Core_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sanskrit Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sanskrit_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sindhi",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sindhi_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Spanish",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Spanish_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tamil",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tamil_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tangkhul",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tangkhul_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu AP",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_AP_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Telugu Telangana",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Telugu_Telangana_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Tibetan",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Tibetan_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Core",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_CORE_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Urdu Elective",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/URDU_Elective_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Accountancy",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Accountancy_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Biology",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Biology_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Bio Technology",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/BioTechnology_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Business Studies",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/BusinessStudies_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Melodic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Carnatic_Melodic_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Vocal",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Carnatic_Vocal_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Carnatic Percussion",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Carnatic_Percussion_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Chemistry",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Chemistry_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Computer Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Computer_Science_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Economics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Economics_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Engineering Graphics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Engineering_Graphics_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Entrepreneurship",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Enterprenuership_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Fine Arts",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Fine_Arts_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Dance",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Indian_Classical_Dances_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Geography",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Geography_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Melodic",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindustan_Melodic_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Percussion",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindustan_Percussion_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Hindustani Vocal",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Hindustan_Vocal_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "History",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/History_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Home Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Home_Science_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Infomatics Practices",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Informatics_Practices_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Knowledge Tradition - Practices India",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/KTPI_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Legal Studies",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/LegalStudies_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Mathematics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Maths_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Applied Mathematics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Applied_Mathematics_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "NCC",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/NCC_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/PhysicalEducation_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Physics",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Physics_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Political Science",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/PoliticalScience_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Psychology",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Psychology_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "Sociology",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/Sociology_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "General Studies",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/General_Studies.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/PhysicalEducation_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education - A handbook for teachers",
+                    "url": "https://cbseacademic.nic.in/ValueEdu.html"
+                },
+                {
+                    "name": "General Studies",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/General_Studies.pdf"
+                },
+                {
+                    "name": "Health and Physical Education",
+                    "url": "https://cbseacademic.nic.in/web_material/CurriculumMain23/SrSec/PhysicalEducation_SrSec_2022-23.pdf"
+                },
+                {
+                    "name": "School Health Manuals",
+                    "url": "https://cbseacademic.nic.in/healthmanual.html"
+                },
+                {
+                    "name": "Value Education - A handbook for teachers",
+                    "url": "https://cbseacademic.nic.in/ValueEdu.html"
+                }
+            ]
+        }
+    ]
+}
